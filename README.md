@@ -2,7 +2,7 @@
 
 **Senior Frontend Engineer** focused on building fast, reliable, and scalable web applications with **React**, **TypeScript**, and modern frontend architecture.
 
-I have 4+ years of production experience in technology and fintech companies, including **Yandex** and **Alfa-Bank**. My work usually sits at the intersection of product engineering, performance optimization, reusable frontend platforms, and clean developer experience.
+I have 4+ years of production experience in technology and fintech companies. My work usually sits at the intersection of product engineering, performance optimization, reusable frontend platforms, and clean developer experience.
 
 ---
 
@@ -47,68 +47,9 @@ I have 4+ years of production experience in technology and fintech companies, in
 
 ---
 
-## Experience highlights
-
-### Alfa-Bank  
-**Senior Frontend Developer**
-
-I work on high-performance fintech products across investments, savings, trading, and marketing campaigns.
-
-Some areas I have contributed to:
-
-- Production fintech flows for savings, investment onboarding, campaigns, and financial calculators
-- Real-time trading interfaces with candlestick charts and WebSocket market updates
-- Migration of a core component library to modern React architecture
-- Frontend performance optimization using profiling, state isolation, and rendering improvements
-- Internal Server-Driven UI libraries used by multiple product teams
-
-### Yandex  
-**Frontend Developer**
-
-I built frontend solutions for search optimization, marketing automation, and high-load internal products.
-
-Key focus areas:
-
-- Automated platforms for email processing and delivery
-- High-load internal services handling large operational workflows
-- CI/CD improvements with Docker, GitHub Actions, and cloud deployments
-- Visual regression testing and frontend quality practices
-- Mentoring frontend engineers and improving team development standards
-
----
-
-## What I care about as an engineer
-
-I like frontend engineering that is not only visually polished, but also stable, measurable, and maintainable.
-
-For me, good frontend means:
-
-- clear product logic
-- predictable state management
-- strong TypeScript usage
-- fast rendering and smooth UX
-- reusable components
-- reliable releases
-- clean communication between product, design, backend, and QA
-
----
-
-## Education
-
-**St. Petersburg State University**  
-Master’s Degree in Applied Mathematics and Computer Science
-
-**St. Petersburg State University**  
-Bachelor’s Degree in Applied Mathematics and Computer Science
-
----
-
 ## Contact
 
 - Email: **alex.privezentsev.work@gmail.com**
-- LinkedIn: **add your LinkedIn link here**
-- GitHub: **add your GitHub link here**
+- LinkedIn: **https://www.linkedin.com/in/aleksandr-privezentsev-6a587641b**
 
----
 
-Thanks for visiting my profile.
